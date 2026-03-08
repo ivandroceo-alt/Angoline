@@ -1,0 +1,3 @@
+  - Inicializa emailjs.init('TUO_USER_ID');
+  - Depois usa emailjs.send('service_id','template_id', {to_email: email, download_link: downloadLink, product_name: p.title});
+  - Assim o e-mail é enviado automaticamente sem necessidade de abrir mailto.
